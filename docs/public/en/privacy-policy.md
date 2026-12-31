@@ -1,141 +1,137 @@
 # GoReady Privacy Policy
 
-Last updated: October 28, 2026
+Last updated: December 31, 2026
 
 ## 1. Introduction
 
-GoReady (“the App”) is designed to help users manage disaster preparedness information, emergency supply inventories, and related emergency response reference materials.
+GoReady (the “App”) is designed to help users manage disaster preparedness information, emergency supply lists, and related emergency response reference materials.
 
-We respect your privacy and design the App according to the principle of data minimization. This Privacy Policy explains how the App stores, uses, and transmits information.
+We value your privacy and have designed the App around the principle of data minimization. This policy explains how the App stores, uses, and transmits data.
 
-## 2. User-Created and Stored Data
+## 2. Data Created and Stored by Users
 
-The App may store the following information in its app-specific storage on the user’s device:
+The App may store the following data in its dedicated storage space on the user's device:
 
 - Emergency bag information
-- Item names, quantities, notes, brands, purchase dates, places of purchase, prices, expiration dates, and warranty dates
-- User-created tags and category names
-- Emergency contact names, relationships, telephone numbers, and notes
+- Item names, quantities, notes, brands, purchase dates, purchase sources, prices, expiration dates, and warranty expiration dates
+- Tag and category names created by users
+- Emergency contact names, relationships, phone numbers, and notes
 - Emergency contact card information, including:
-  - Name
-  - Telephone number
+  - Names
+  - Phone numbers
   - Emergency meeting locations
-- Images selected by the user and associated with emergency bags, items, or emergency contact cards
+- Images selected by users and associated with emergency bags, items, or emergency contact cards
 
-This information is primarily stored in the App’s local, app-specific storage.
+This data is primarily stored in the App's dedicated local storage space. GoReady does not currently provide a developer-operated account system or cloud synchronization service for disaster preparedness data, and does not upload the databases or images described above to the developer's servers.
 
-GoReady currently does not provide a developer-operated account system or cloud synchronization service for emergency preparedness data. The App does not upload the database or associated images described above to servers operated by the GoReady developer.
+## 3. Operating System Backups and Device Transfers
 
-## 3. Operating System Backups and Device Transfer
+Depending on the user's device, operating system version, and backup settings, the App's local data may be backed up and restored through Apple iCloud Backup, Android Auto Backup, or device transfer features provided by the operating system.
 
-Depending on the user’s device, operating system version, and backup settings, the App’s local data may be backed up or restored through Apple iCloud Backup, Android Auto Backup, or operating-system device transfer features.
+These backups are handled by Apple, Google, or the device manufacturer under their respective terms of service and privacy policies. They are not a cloud synchronization feature provided by GoReady.
 
-These backups are processed by Apple, Google, or the device manufacturer under their respective terms and privacy policies. They are not cloud synchronization services provided by GoReady.
-
-Users can manage available backup options through their device settings.
+Users can manage available backup options through their device's system settings.
 
 ## 4. Permissions and Device Features
 
-The App may request the following permissions when required by a feature.
+The App may request the following permissions as needed for its features:
 
 ### Photo Access
 
-When the user selects an image for an emergency bag, item, or emergency contact card, the App may request access to the selected photo.
-
-The selected image is copied into the App’s app-specific storage.
+When users select images for emergency bags, items, or emergency contact cards, the App requests access to the photos they select. Selected images are copied to the App's dedicated storage space.
 
 ### Notifications
 
-The App may request notification permission to provide disaster preparedness reminders, such as item expiration reminders.
+The App may request notification permission to provide disaster preparedness reminders, such as item expiration reminders. These reminders are handled by the device's notification features.
 
-These reminders are handled through the device’s notification system.
+### Location Access
 
-### Location
+When users choose to include their current location in a safety check-in text message, the App requests foreground location permission and obtains their latitude and longitude at that time.
 
-When the user chooses to include their current location in a safety check-in message, the App requests foreground location permission and obtains the device’s current latitude and longitude.
+Location information is used to generate the text message content requested by the user. The App does not continuously track location or transmit location to the GoReady developer's servers.
 
-The location is used to prepare the message requested by the user. The App does not continuously track the user’s location and does not send this location to servers operated by the GoReady developer.
+Users may deny permissions or change them at any time through their device settings.
 
-Users may decline these permissions or change them at any time through their device settings.
+## 5. Data Users Choose to Share
 
-## 5. Information Shared at the User’s Direction
+When users use the calling or safety check-in text message features, the App may pass phone numbers, names, and the current location users choose to include to the device's phone or messaging app for processing.
 
-When the user uses the calling or safety check-in messaging feature, the App may provide a telephone number, name, and—if specifically selected by the user—the user’s current location to the device’s phone or messaging application.
+Users confirm text messages through the system messaging interface before sending them. Once a message is sent, the relevant data is handled by the user's telecommunications provider, messaging service, and recipients.
 
-The user reviews and confirms the message through the system messaging interface before sending it. After the message is sent, the information may be processed by the user’s telecommunications provider, messaging service, and the recipient.
-
-When the user opens a bug report or feedback form, the App directs the user to a form provided through Google Forms. To assist with troubleshooting, the form link may be prefilled with the following technical information:
+When users open a bug report or feedback form, they are taken to a form service provided by Google. To help troubleshoot issues, form links may prefill the following technical information:
 
 - Device platform
 - Operating system version
-- App version and build number
-- Device time zone, for bug reports only
+- App version and build version
+- Device time zone (bug reports only)
 
-Information that the user enters and submits through the form is processed by Google and the GoReady maintenance team for the stated purpose of the form.
-
-Users should not include emergency contact card information, telephone numbers, precise location data, or other unnecessary sensitive information in these forms.
+Content users choose to enter in these forms is processed by Google and the GoReady maintenance team for the purposes of the form. Please do not enter emergency contact card information, phone numbers, precise locations, or other unnecessary sensitive data in these forms.
 
 GoReady does not sell user data.
 
 ## 6. Error Monitoring and Diagnostic Data
 
-To maintain the stability of the App, we use Sentry for error and crash monitoring in production and preview versions.
+To maintain the App's stability, the App uses Sentry for error and crash monitoring in production and preview versions.
 
 Diagnostic data that may be transmitted includes:
 
 - Error types, error codes, and technical stack traces
 - App version, runtime environment, and update identifiers
-- Technical information such as operating system, device platform, language, and time zone
-- A randomly generated installation identifier
+- Technical information such as the operating system, device platform, device model, device name (when available), language, and time zone
+- A randomly generated installation identifier, as well as device or session identifiers generated by Sentry or the relevant runtime environment
+- Stability information such as installation time, session status, and crash status
+- Performance diagnostic information such as launch duration
 - Database schema version
-- Types of features or actions involved when an error occurs
+- The feature or type of operation involved when an error occurs, along with limited records of feature interactions before the error
 
-We have disabled Sentry's default transmission of personally identifiable information and implemented data filtering mechanisms to reduce the risk of unintentionally transmitting names, phone numbers, meeting locations, notes, or other sensitive information.
+The installation identifier is used to associate multiple diagnostic events from the same installation to help troubleshoot issues. This identifier is not generated from a name or phone number, but it allows diagnostic data to be linked to the same installation. Accordingly, the related diagnostic data, interaction records, and identifying information are not fully anonymous. The installation identifier is stored on the device and may persist through operating system backups or device transfers.
 
-Diagnostic data is processed by Sentry in accordance with its privacy and security policies and is used solely for error analysis, system security, and service improvement.
+The App has disabled Sentry's default transmission of personally identifiable information and applies data filtering mechanisms to reduce the risk of accidentally transmitting names, phone numbers, meeting locations, notes, or other sensitive content. The scope of filtering varies by event source and platform, and we cannot guarantee that error messages from third-party components or native crash data are entirely free of personal information.
+
+The App does not currently enable Sentry's Tracing, Profiling, Session Replay, error screenshot, or view hierarchy capture features. However, it may still transmit the diagnostic information described above, including launch duration and session information.
+
+When diagnostic data is transmitted, Sentry may also receive necessary connection information, such as the network connection's source IP address.
+
+Diagnostic data is processed by Sentry under its privacy and security terms and is used only for error analysis, system security, and service improvement, including maintaining App functionality, reducing crashes, and improving stability and performance.
 
 ## 7. Data Retention and Deletion
 
-Users can edit or delete data they have created within the App.
+Users can edit or delete the data they create within the App.
 
-When data is deleted, the App removes the corresponding local data. However, copies previously created by an operating-system backup may continue to exist under the backup retention practices of Apple, Google, or the device manufacturer. Such data may reappear if an earlier device backup is restored.
+When data is deleted, the App removes the corresponding local data. However, backups previously created by the operating system may remain under the backup retention rules of Apple, Google, or the device manufacturer, and the data may reappear when a device is restored.
 
-Uninstalling the App will generally remove data from the App’s app-specific storage on the current device. It may not automatically delete:
+Uninstalling the App generally deletes the data in the App's dedicated storage space on the current device, but does not necessarily automatically delete existing system cloud backups, sent text messages, or previously submitted bug reports and feedback.
 
-- Existing cloud or device backups
-- Messages that have already been sent
-- Bug reports or feedback that has already been submitted
+Retention periods for error monitoring and form data depend on the relevant service providers and the period needed for GoReady maintenance.
 
-Diagnostic information and form submissions are retained only for the period required by the relevant service provider and the GoReady maintenance team for the purposes described in this policy.
+Uninstalling the App or deleting local data does not automatically delete diagnostic data previously transmitted to Sentry. To ask about diagnostic data retention or request deletion, please contact us using the contact details in Section 11 of this policy. We will handle requests based on the identifying information available, technical feasibility, and applicable requirements.
 
-## 8. Third-Party and System Services
+## 8. Third-Party Services
 
-The App may use or interact with the following third-party or operating-system services:
+The App may use the following third-party or system services:
 
 - System backup and device transfer services provided by Apple or Google
-- Sentry error-monitoring services
-- Google Forms for bug reports and feedback
-- Device phone, messaging, notification, photo-selection, and location services
+- Sentry error monitoring services
+- Google Forms bug reporting and feedback services
+- The device's phone, messaging, notification, photo selection, and location services
 
-These services may process information under their own privacy policies.
+Third-party services may process data under their respective privacy policies.
 
-## 9. Children’s Privacy
+## 9. Children's Privacy
 
-GoReady is not specifically designed for children who are below the age at which they may independently consent under applicable law.
+GoReady is not specifically designed for children below the age at which applicable law allows them to provide consent independently.
 
-If a parent or legal guardian allows a child to use the App, they should assist the child in avoiding the entry or external transmission of unnecessary sensitive personal information.
+If parents or guardians allow children to use the App, they should help them avoid entering or transmitting unnecessary sensitive personal data.
 
 ## 10. Changes to This Privacy Policy
 
-We may update this Privacy Policy to reflect changes to the App’s features, legal requirements, or third-party services.
+This privacy policy may be updated to reflect changes to features, regulations, or third-party services. When we update it, we will revise the “Last updated” date at the top of this policy.
 
-When this policy is updated, we will revise the “Last updated” date shown above.
-
-If a change materially affects how information is collected, used, or shared, we may provide an additional notice within the App or through an appropriate publication channel.
+If a change materially affects how data is collected, used, or shared, we will provide notice in the App or through relevant release channels as appropriate.
 
 ## 11. Contact Us
 
-If you have questions about this Privacy Policy or the App’s data-handling practices, please contact us at:
+If you have any questions about this privacy policy or how data is handled, please contact:
 
-GoReady Support
+GoReady Support  
 Email: rowan.li.tw@gmail.com
